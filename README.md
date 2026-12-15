@@ -24,7 +24,7 @@ Language features, if added, come through LSP.
 
 ## Docs
 
-- [RSCode analysis and IntelliJ comparison](docs/rscode-analysis-and-intellij-comparison.md)
+- RSCode analysis and IntelliJ comparison: kept in the development workspace repo (BranKein/rsjet-dev, `docs/`).
 
 ## License and trademarks
 
